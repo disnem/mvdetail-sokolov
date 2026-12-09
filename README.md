@@ -1,0 +1,2 @@
+# mvdetail-sokolov
+MVdetail, Sokolov
